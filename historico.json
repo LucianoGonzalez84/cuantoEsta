@@ -1,34 +1,6 @@
 {
   "ultimas_cotizaciones": [
     {
-      "fecha": "2026-12-04T03:49:27.994Z",
-      "timestamp": 1796356167994,
-      "blue": {
-        "compra": 1645,
-        "venta": 1665
-      },
-      "oficial": {
-        "compra": 1595,
-        "venta": 1645
-      },
-      "mep": {
-        "compra": 1644.2,
-        "venta": 1662.3
-      },
-      "ccl": {
-        "compra": 1747.7,
-        "venta": 1750.6
-      },
-      "tarjeta": {
-        "compra": 2073.5,
-        "venta": 2138.5
-      },
-      "cripto": {
-        "compra": 1739.37,
-        "venta": 1742.95
-      }
-    },
-    {
       "fecha": "2026-12-05T11:26:12.028Z",
       "timestamp": 1796469972028,
       "blue": {
@@ -194,6 +166,34 @@
       "cripto": {
         "compra": 1748.92,
         "venta": 1755.15
+      }
+    },
+    {
+      "fecha": "2026-12-11T18:56:42.600Z",
+      "timestamp": 1797015402600,
+      "blue": {
+        "compra": 1660,
+        "venta": 1680
+      },
+      "oficial": {
+        "compra": 1605,
+        "venta": 1655
+      },
+      "mep": {
+        "compra": 1659.8,
+        "venta": 1661.4
+      },
+      "ccl": {
+        "compra": 1759.9,
+        "venta": 1760.4
+      },
+      "tarjeta": {
+        "compra": 2086.5,
+        "venta": 2151.5
+      },
+      "cripto": {
+        "compra": 1755.19,
+        "venta": 1758.29
       }
     }
   ]
